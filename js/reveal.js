@@ -1,6 +1,11 @@
 (function () {
+  const targets = '.section-header, .card, .about-body, .about-photo, .timeline-item, .skills-section, .contact-grid, .rec-grid, .projects-grid, .events-grid, .certs-grid';
+  document.querySelectorAll(targets).forEach((item, index) => {
+    item.classList.add('reveal');
+    if (index % 3 === 1) item.classList.add('reveal-delay');
+  });
   const items = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window)) {
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     items.forEach(item => item.classList.add('is-visible'));
     return;
   }
