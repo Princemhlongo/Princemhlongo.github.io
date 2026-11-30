@@ -3,16 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Princess Mhlongo — Portfolio</title>
-  <meta name="description" content="Software developer and Computer Science student based in Durban, South Africa." />
+  <meta name="theme-color" content="#10110f" />
+  <title>Princess Mhlongo — Software Developer & Technology Builder</title>
+  <meta name="description" content="Princess Mhlongo is a Durban-based application development student and software developer building thoughtful digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
-<body>
-
+<body class="home-page">
   <header class="site-header">
-    <div class="site-logo">P. Mhlongo</div>
-    <nav>
+    <a class="site-logo" href="index.html" aria-label="Princess Mhlongo home">PM<span>.</span></a>
+    <nav aria-label="Main navigation">
       <ul class="site-nav">
         <li><a href="index.html" class="active">Home</a></li>
         <li><a href="about.html">About</a></li>
@@ -23,85 +26,89 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <a href="resume.pdf" download class="btn btn--ghost btn--sm">
-      <i class="fas fa-download"></i> Download CV
-    </a>
+    <a href="resume.pdf" download class="btn btn--ghost btn--sm header-cv"><i class="fas fa-arrow-down"></i> CV</a>
   </header>
 
-  <section class="page-hero">
-    <div class="hero-grid">
-
-      <div class="hero-content">
-        <div class="status-badge">
-          <span class="status-dot"></span>
-          Currently: Computer Science Student &amp; Building
+  <main>
+    <section class="page-hero cinematic-hero">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-kicker"><span class="status-dot"></span> SOFTWARE · PEOPLE · POSSIBILITY</p>
+          <h1 class="hero-name"><span class="given">Princess</span><span class="family">Mhlongo<span class="hero-period">.</span></span></h1>
+          <p class="hero-role">Application Development Student <span class="role-divider">/</span> Software Developer</p>
+          <p class="hero-tagline">I turn ideas into <em>digital experiences</em> — building thoughtful technology that helps people, businesses and communities move forward.</p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn--primary">Explore my work <i class="fas fa-arrow-up-right-from-square"></i></a>
+            <a href="contact.html" class="btn btn--ghost">Let's connect <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <p class="hero-location"><i class="fas fa-location-dot"></i> Durban, South Africa <span>·</span> Open to opportunities</p>
         </div>
-
-        <h1 class="hero-name">
-          <span class="given">Princess</span>
-          <span class="family">Mhlongo.</span>
-        </h1>
-
-        <p class="hero-role">
-          <span id="typing-text"></span>
-        </p>
-
-        <p class="hero-tagline">
-          Building technology that <strong>empowers people, businesses, and communities</strong>.
-          Software developer based in Durban, South Africa.
-        </p>
-
-        <div class="hero-actions">
-          <a href="projects.html" class="btn btn--primary">
-            <i class="fas fa-folder-open"></i> View My Work
-          </a>
-          <a href="contact.html" class="btn btn--ghost">
-            <i class="fas fa-paper-plane"></i> Get In Touch
-          </a>
+        <div class="hero-visual reveal reveal-delay">
+          <div class="portrait-frame"><img src="images/Princess.jpeg" alt="Portrait of Princess Mhlongo" /></div>
+          <div class="portrait-caption"><span>CURIOUS BY NATURE.</span><span>BUILT TO CREATE.</span></div>
+          <div class="hero-index">01 <span>/</span> 06</div>
         </div>
       </div>
+      <div class="hero-bottomline"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>PORTFOLIO · 2026</span></div>
+    </section>
 
-      <div class="hero-photo">
-        <img src="images/Princess.jpeg" alt="Princess Mhlongo" />
+    <section class="proof-strip reveal">
+      <div class="proof-item"><strong>01</strong><span>Hackathon<br>Winner</span></div>
+      <div class="proof-item"><strong>NQF 5</strong><span>Qualification<br>with distinction</span></div>
+      <div class="proof-item"><strong>TECH</strong><span>Research &amp; innovation<br>leadership</span></div>
+      <div class="proof-item"><strong>BUILD</strong><span>Web · Software<br>Digital solutions</span></div>
+    </section>
+
+    <section class="page-section home-intro section-light">
+      <div class="section-container intro-grid">
+        <div class="intro-aside reveal"><p class="section-eyebrow">A little about my approach</p><span class="intro-number">01—02</span></div>
+        <div class="intro-main reveal">
+          <h2 class="editorial-heading">Technology should do more than work. It should <em>make a difference.</em></h2>
+          <p class="section-lead">I’m a Computer and Information Sciences student specialising in Application Development, with a growing body of work across software, web experiences and technology initiatives. I enjoy moving between analytical problem-solving and creative execution — from the first sketch of an idea to a working product.</p>
+          <a href="about.html" class="text-link">More about my journey <i class="fas fa-arrow-right"></i></a>
+        </div>
       </div>
+    </section>
 
-    </div>
-  </section>
+    <section class="page-section home-work section-dark">
+      <div class="section-container">
+        <div class="section-header reveal"><p class="section-eyebrow">Selected work · 02</p><h2 class="section-title">Ideas made <em>tangible.</em></h2><p class="section-lead">A selection of academic builds and client-facing digital work. Each project is a chance to solve a real problem with care.</p></div>
+        <div class="featured-work-grid">
+          <a class="featured-work featured-work-large reveal" href="projects.html"><span class="work-number">01 / CLIENT</span><span class="work-art work-art-web"><i class="fas fa-window-maximize"></i><i class="fas fa-code"></i><i class="fas fa-mobile-screen"></i></span><span class="work-copy"><strong>Digital brand experiences</strong><small>Web design · Responsive development · Supabase</small></span><i class="fas fa-arrow-up-right-from-square work-arrow"></i></a>
+          <a class="featured-work reveal reveal-delay" href="projects.html"><span class="work-number">02 / SOFTWARE</span><span class="work-art work-art-code"><i class="fas fa-terminal"></i><span>{ }</span></span><span class="work-copy"><strong>Software with purpose</strong><small>Java · C# · Application development</small></span><i class="fas fa-arrow-up-right-from-square work-arrow"></i></a>
+        </div>
+        <div class="work-cta"><a href="projects.html" class="text-link text-link-light">View all projects <i class="fas fa-arrow-right"></i></a></div>
+      </div>
+    </section>
 
-  <footer class="site-footer">
+    <section class="page-section home-values section-cream">
+      <div class="section-container values-grid">
+        <div class="reveal"><p class="section-eyebrow">Beyond the screen · 03</p><h2 class="editorial-heading">A builder, a collaborator, a <em>lifelong learner.</em></h2></div>
+        <div class="values-list reveal">
+          <div><span>01</span><p><strong>Technology leadership</strong>Research, innovation and community-focused initiatives with KZN Tech Horizons.</p></div>
+          <div><span>02</span><p><strong>Community &amp; collaboration</strong>Hackathons, facilitation and creating room for emerging talent to contribute.</p></div>
+          <div><span>03</span><p><strong>Continuous growth</strong>Exploring software engineering, cloud, AI and the human side of technology.</p></div>
+          <a href="events.html" class="text-link">Explore events &amp; activities <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section home-contact section-dark">
+      <div class="section-container contact-banner reveal"><p class="section-eyebrow">Have something in mind? · 04</p><h2>Let's make<br><em>something meaningful.</em></h2><div class="contact-banner-bottom"><p>Open to junior developer opportunities, internships, freelance projects and thoughtful collaborations.</p><a href="contact.html" class="btn btn--primary">Start a conversation <i class="fas fa-arrow-right"></i></a></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer cinematic-footer">
+    <div class="footer-brand">PM<span>.</span><small>Building with intention.</small></div>
     <div class="footer-social">
-      <a href="https://www.linkedin.com/in/princess-mhlongo-917301329" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <i class="fab fa-linkedin-in"></i>
-      </a>
-      <a href="https://github.com/Princemhlongo" target="_blank" rel="noopener" aria-label="GitHub">
-        <i class="fab fa-github"></i>
-      </a>
-      <a href="mailto:princessnqobilemhlongo@gmail.com" aria-label="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
+      <a href="https://www.linkedin.com/in/princess-mhlongo-917301329" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/Princemhlongo" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="mailto:princessnqobilemhlongo@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
     </div>
-    <div style="text-align:right;">
-      <p class="footer-copy">&copy; 2026 Miss Mhlongo &middot; Njomane Devs &middot; Durban, ZA</p>
-      <p class="footer-copy" style="margin-top:0.2rem;opacity:0.5;font-size:0.72rem;">Site preview &middot; Full version coming soon</p>
-    </div>
+    <p class="footer-copy">© 2026 Princess Mhlongo · Durban, South Africa</p>
   </footer>
-
-  <script>
-    const roles = ["Software Developer", "CS Student", "Problem Solver", "Builder"];
-    let roleIndex = 0, charIndex = 0, deleting = false;
-    const el = document.getElementById("typing-text");
-    function type() {
-      const current = roles[roleIndex];
-      el.textContent = deleting ? current.slice(0, charIndex--) : current.slice(0, charIndex++);
-      if (!deleting && charIndex > current.length) { setTimeout(() => { deleting = true; type(); }, 1600); return; }
-      if (deleting && charIndex < 0) { deleting = false; roleIndex = (roleIndex + 1) % roles.length; }
-      setTimeout(type, deleting ? 55 : 95);
-    }
-    type();
-  </script>
-
+  <script src="js/reveal.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
   <script src="js/birthday-confetti.js"></script>
-
 </body>
 </html>
